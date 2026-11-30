@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Admin Console | Commerce API</title><link rel="stylesheet" href="/styles.css"><script src="/admin.js" defer></script></head>
+<body>
+<header class="topbar"><a class="brand" href="/"><span class="brand-mark">C</span><span>Commerce Console</span></a><div class="account"><span id="identity">Not signed in</span><button id="logout" class="button button-light hidden">Sign out</button></div></header>
+<main class="shell">
+  <section class="intro"><p class="eyebrow">OPERATIONS</p><h1>Admin workspace</h1><p>Manage the catalog, review orders, and inspect administrative audit events.</p></section>
+  <section id="login-panel" class="panel login-panel"><div><p class="eyebrow">ADMIN ACCESS</p><h2>Sign in</h2><p class="muted">Use an administrator account created with the bootstrap script.</p></div><form id="login-form"><label>Email<input name="email" type="email" required autocomplete="username"></label><label>Password<input name="password" type="password" required autocomplete="current-password"></label><button class="button" type="submit">Sign in</button></form></section>
+  <section id="dashboard" class="hidden">
+    <div class="section-heading"><div><p class="eyebrow">CATALOG</p><h2>Products</h2></div></div>
+    <section class="panel"><form id="product-form" class="product-form"><label>SKU<input name="sku" required placeholder="KEYBOARD-001"></label><label>Product name<input name="name" required placeholder="Mechanical Keyboard"></label><label>Category<input name="category" placeholder="Accessories"></label><label>Price (cents)<input name="priceCents" type="number" min="0" required placeholder="7999"></label><label>Stock<input name="stock" type="number" min="0" required placeholder="20"></label><label class="span-two">Description<input name="description" placeholder="Short product description"></label><button class="button" type="submit">Add product</button></form></section>
+    <section id="products" class="table-panel"></section>
+    <div class="section-heading"><div><p class="eyebrow">FULFILMENT</p><h2>Recent orders</h2></div><button id="refresh" class="button button-light">Refresh data</button></div>
+    <section id="orders" class="table-panel"></section>
+    <div class="section-heading"><div><p class="eyebrow">TRACEABILITY</p><h2>Audit log</h2></div></div>
+    <section id="audit" class="table-panel"></section>
+  </section>
+  <p id="message" class="message" role="status"></p>
+</main><footer><span>Secure Commerce API</span><span>Demo checkout · No payment data collected</span></footer>
+</body></html>
